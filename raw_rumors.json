@@ -1,0 +1,74 @@
+[
+  {
+    "id": "HPA-11098",
+    "title": "檸檬水可以調整酸性體質並預防癌症嗎？",
+    "rumor_claim": "喝檸檬水能改變酸性體質，讓身體變鹼性並預防癌症。",
+    "official_fact": "國民健康署說明，檸檬含有維生素 C 等營養素，但飲用檸檬水沒有改變人體體質的功效；適量飲用即可。",
+    "key_evidence": "沒有改變體質的功效",
+    "source_url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=1425&pid=11098&sid=9832",
+    "publish_date": "2019-07-05"
+  },
+  {
+    "id": "HPA-10272",
+    "title": "蜂蜜檸檬真的可以抗癌嗎？",
+    "rumor_claim": "蜂蜜檸檬水可以抗癌。",
+    "official_fact": "國民健康署指出，目前醫學實證無法證實蜂蜜或檸檬具有抗癌效果。未滿 1 歲幼兒應避免食用蜂蜜；身體不適應就醫，不要以偏方延誤治療。",
+    "key_evidence": "無法證實蜂蜜或檸檬具有抗癌效果",
+    "source_url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=127&pid=10272",
+    "publish_date": "2019-02-14"
+  },
+  {
+    "id": "HPA-18420",
+    "title": "檸檬、薑、醋能清通阻塞血管嗎？",
+    "rumor_claim": "檸檬、薑、醋連吃一個月，就能讓血管變乾淨、打通阻塞。",
+    "official_fact": "國民健康署指出，這類混合食療配方沒有實證可預防或治療心血管阻塞。預防心血管疾病應管理三高、維持健康生活型態並定期健檢。",
+    "key_evidence": "並無實證可預防或治療心血管阻塞",
+    "source_url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=127&pid=18420",
+    "publish_date": "2025-02-04"
+  },
+  {
+    "id": "HPA-8504",
+    "title": "沒有症狀就不需要進行癌症篩檢嗎？",
+    "rumor_claim": "沒有症狀就不用做癌症篩檢。",
+    "official_fact": "國民健康署說明，部分癌症或癌前病變早期可能沒有明顯症狀。符合資格者可依官方建議接受篩檢；篩檢結果仍需依規定進一步確認。",
+    "key_evidence": "早期可能沒有明顯症狀",
+    "source_url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=127&pid=8504",
+    "publish_date": "2018-04-18"
+  },
+  {
+    "id": "HPA-8154",
+    "title": "癌症篩檢工具越貴越好嗎？",
+    "rumor_claim": "做越貴、越多種癌症篩檢，就越準確、越健康。",
+    "official_fact": "國民健康署指出，癌症篩檢工具並非越貴越好，任何篩檢都可能有偽陽性或偽陰性。應依個人風險選擇有建議效益的項目，陽性結果需進一步檢查確認。",
+    "key_evidence": "不是越貴越好",
+    "source_url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=127&pid=8154",
+    "publish_date": "2018-02-23"
+  },
+  {
+    "id": "HPA-8610",
+    "title": "隔夜茶真的會致癌嗎？",
+    "rumor_claim": "喝隔夜茶會致癌。",
+    "official_fact": "國民健康署指出，目前沒有研究證實隔夜茶會致癌；茶水放置過久仍可能滋生微生物或變質。若茶水混濁、濃稠就應倒掉，並妥善保存飲品。",
+    "key_evidence": "目前尚無研究證實隔夜茶會致癌",
+    "source_url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=127&pid=8610",
+    "publish_date": "2018-05-21"
+  },
+  {
+    "id": "HPA-3748",
+    "title": "喝水也會變胖嗎？",
+    "rumor_claim": "喝白開水也會讓人變胖。",
+    "official_fact": "國民健康署說明，水不提供熱量，正常飲水不會增加體脂肪；日常飲水需求仍會因活動、健康狀況等而不同。",
+    "key_evidence": "正常喝水並不會增加體重",
+    "source_url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=127&pid=3748",
+    "publish_date": "2016-02-02"
+  },
+  {
+    "id": "HPA-16363",
+    "title": "減重時只吃水煮餐比較健康嗎？",
+    "rumor_claim": "減重期間完全不吃油、只吃水煮餐最好。",
+    "official_fact": "國民健康署指出，長期只吃水煮食物可能造成油脂攝取不足。減重仍要攝取足夠營養，並採取少油飲食與規律運動；個人健康需求請諮詢專業人員。",
+    "key_evidence": "會導致油脂攝取不足",
+    "source_url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=127&pid=16363",
+    "publish_date": "2023-02-21"
+  }
+]

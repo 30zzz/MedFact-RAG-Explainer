@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.streamlit/secrets.toml
+.pytest_cache/
+.coverage
+data/vector_store/*
+!data/vector_store/.gitkeep
+models/

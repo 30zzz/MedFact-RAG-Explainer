@@ -1,0 +1,1 @@
+"""MedFact RAG application package."""
